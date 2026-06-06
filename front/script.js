@@ -43,7 +43,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
         messageBox.hidden = false;
 
-        // Seguro
         messageBox.textContent =
           data.message || "Usuário ou senha inválidos";
 
